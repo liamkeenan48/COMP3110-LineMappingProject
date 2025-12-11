@@ -1,0 +1,9 @@
+public class JavaSum1 {
+    public static int sum(int[] arr) {
+        int total = 0;
+        for (int x : arr) {
+            total += x;
+        }
+        return total;
+    }
+}

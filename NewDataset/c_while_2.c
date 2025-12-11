@@ -1,0 +1,11 @@
+#include <stdio.h>
+
+int main() {
+    int count = 0;
+    while (count < 3) {
+        printf("Count = %d\n", count);
+        count++;
+    }
+    printf("Done\n");
+    return 0;
+}
